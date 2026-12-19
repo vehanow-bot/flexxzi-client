@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FLEXXZI CLIENT — GOD KING EDITION</title>
+<style>
+:root{--a:#a879ff;--a2:#7040cc;--bg:#090711;--panel:#151020;--panel2:#1c152b;--txt:#f4efff;--muted:#a79bbd;--line:#302342}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#35205b 0,transparent 45%),var(--bg);color:var(--txt);font:14px Inter,ui-sans-serif,system-ui,sans-serif;min-height:100vh}
+.app{max-width:1120px;margin:28px auto;padding:0 18px}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}.brand{display:flex;gap:13px;align-items:center}.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--a),#432078);display:grid;place-items:center;font-weight:1000;font-size:19px;box-shadow:0 8px 30px #8b5cf655}.brand h1{font-size:17px;margin:0;letter-spacing:1.5px}.brand small{color:var(--muted);letter-spacing:2px}.pill{border:1px solid var(--line);border-radius:99px;padding:8px 12px;color:var(--muted);font-size:12px}
+.shell{display:grid;grid-template-columns:205px 1fr;min-height:690px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#0e0b16eF;box-shadow:0 25px 90px #0009}
+aside{padding:22px 14px;background:#100c1b;border-right:1px solid var(--line)}.section-label{color:#756987;font-size:10px;letter-spacing:2px;margin:12px 10px}.nav{width:100%;text-align:left;border:0;background:transparent;color:#b8adc9;padding:11px 12px;border-radius:10px;margin:2px 0;cursor:pointer}.nav.active,.nav:hover{background:linear-gradient(90deg,#7442b633,transparent);color:var(--txt);box-shadow:inset 2px 0 var(--a)}.main{padding:25px 28px}.heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.heading h2{font-size:23px;margin:0 0 5px}.sub{color:var(--muted);font-size:12px}.actions{display:flex;gap:8px}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--txt);padding:9px 13px;border-radius:9px;cursor:pointer}.btn.primary{background:linear-gradient(135deg,var(--a2),#48237d);border-color:#9c71e5}.btn:hover{filter:brightness(1.2)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:23px 0}.stat{padding:15px;border:1px solid var(--line);background:linear-gradient(145deg,#1b1428,#100d18);border-radius:13px}.stat b{display:block;font-size:20px}.stat span{font-size:11px;color:var(--muted)}
+.toolbar{display:flex;gap:10px;margin:18px 0}.search{flex:1;background:#100d18;border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:11px 13px;outline:none}.search:focus{border-color:var(--a)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.module{border:1px solid var(--line);background:linear-gradient(140deg,#1a1425,#110e19);border-radius:13px;padding:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;transition:.18s}.module:hover{border-color:#7954ac;transform:translateY(-1px)}.module strong{display:block;font-size:13px}.module small{display:block;color:var(--muted);font-size:11px;margin-top:4px;line-height:1.4}.switch{width:39px;height:22px;border:0;border-radius:99px;background:#393143;padding:3px;cursor:pointer;flex:none}.switch:after{content:"";display:block;width:16px;height:16px;background:#aaa1b6;border-radius:50%;transition:.18s}.switch.on{background:var(--a2)}.switch.on:after{transform:translateX(17px);background:white}
+.themes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.theme{border:1px solid var(--line);background:#151020;border-radius:12px;padding:13px;text-align:left;color:var(--txt);cursor:pointer}.theme.selected{border-color:var(--a);box-shadow:0 0 0 1px var(--a)}.swatches{display:flex;gap:5px;margin-bottom:10px}.swatches i{height:26px;flex:1;border-radius:6px}.preview{margin-top:20px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#0b0911}.preview h3{font-size:12px;color:var(--muted);margin:0 0 12px}.hudline{display:inline-block;padding:7px 9px;background:#171020;border-left:2px solid var(--a);border-radius:5px;margin:3px;color:var(--txt);font:12px ui-monospace,monospace}.foot{display:flex;justify-content:space-between;color:#776b89;font-size:11px;margin:16px 3px}
+.hidden{display:none!important}
+@media(max-width:720px){.shell{grid-template-columns:1fr}.shell aside{display:flex;gap:4px;overflow:auto;border-right:0;border-bottom:1px solid var(--line);padding:9px}.section-label{display:none}.nav{white-space:nowrap;width:auto;margin:0}.main{padding:20px 14px}.cards{grid-template-columns:1fr}.themes{grid-template-columns:repeat(2,1fr)}.stats{gap:7px}.stat{padding:10px}.heading{align-items:center}.heading h2{font-size:18px}}
+</style></head>
+<body><div class="app">
+<header class="top"><div class="brand"><div class="logo">F</div><div><h1>FLEXXZI CLIENT</h1><small>GOD KING EDITION</small></div></div><div class="pill">FABRIC • 1.21.11 • JAVA 21</div></header>
+<div class="shell"><aside><div class="section-label">WORKSPACE</div><button class="nav active" data-page="modules">◈ &nbsp; Modules</button><button class="nav" data-page="themes">◉ &nbsp; Themes</button><button class="nav" data-page="hud">▦ &nbsp; HUD Preview</button><button class="nav" data-page="about">✦ &nbsp; About</button><div class="section-label" style="margin-top:25px">CLIENT STATUS</div><div style="padding:8px 10px;color:#a99dbb;font-size:11px;line-height:1.9">● Local preview<br>● Demo toggles only<br>● No Minecraft connection</div></aside>
+<main class="main">
+<section id="modules"><div class="heading"><div><h2>Module Control</h2><div class="sub">Manage your FLEXXZI client modules.</div></div><div class="actions"><button class="btn" id="allOn">Enable all</button><button class="btn" id="allOff">Disable all</button></div></div>
+<div class="stats"><div class="stat"><b id="enabledCount">0</b><span>ENABLED MODULES</span></div><div class="stat"><b>1.21.11</b><span>MINECRAFT TARGET</span></div><div class="stat"><b>21</b><span>JAVA TOOLCHAIN</span></div></div>
+<div class="toolbar"><input class="search" id="search" placeholder="Search modules..."><select class="btn" id="filter"><option value="all">All categories</option><option>HUD</option><option>UTILITY</option><option>VISUAL</option><option>COUNTER</option></select></div><div class="cards" id="moduleCards"></div></section>
+<section id="themes" class="hidden"><div class="heading"><div><h2>Theme Gallery</h2><div class="sub">Choose your royal color identity.</div></div></div><div class="themes" id="themeCards" style="margin-top:22px"></div></section>
+<section id="hud" class="hidden"><div class="heading"><div><h2>HUD Preview</h2><div class="sub">Illustrative HUD layout. In-game positions are managed by the HUD editor.</div></div></div><div class="preview"><h3>ON-SCREEN DISPLAY • DEMO</h3><span class="hudline">FPS 240</span><span class="hudline">PING 32ms</span><span class="hudline">XYZ 120 / 64 / -48</span><span class="hudline">CPS 8 | 4</span><span class="hudline">DIR NORTH</span><span class="hudline">SPEED 4.21 m/s</span><span class="hudline">W A S D</span></div></section>
+<section id="about" class="hidden"><h2>FLEXXZI CLIENT</h2><p class="sub">GOD KING EDITION • Creator: FLEXXZI</p><div class="preview"><p>Premium client-side Fabric mod concept and local interactive UI preview.</p><p class="sub">This HTML is a standalone demo. Its switches and theme selection do not change Minecraft or the Java mod configuration.</p></div></section>
+</main></div><div class="foot"><span>FLEXXZI CLIENT — GOD KING EDITION</span><span>CREATED BY FLEXXZI</span></div></div>
+<script>
+const modules=[
+['fps_hud','Small Clean FPS','Compact cached FPS readout.','HUD',true],
+['advanced_fps','Advanced FPS Display','Current, minimum and maximum FPS.','HUD',false],
+['keystrokes','Keystrokes HUD','Live movement key indicator.','HUD',true],
+['wasd_display','WASD Display','Minimal WASD key display.','HUD',false],
+['cps_counter','CPS Counter','Left and right clicks per second.','HUD',true],
+['armor_hud','Armor HUD','Equipped armor durability.','HUD',true],
+['ping','Ping Display','Server latency in milliseconds.','HUD',true],
+['coordinates','Coordinates HUD','Player XYZ position.','HUD',true],
+['direction','Direction HUD','Facing direction.','HUD',true],
+['world_clock','World Clock','In-game world time.','HUD',false],
+['speed_display','Speed Display','Horizontal movement speed.','HUD',false],
+['memory_display','Memory Display','JVM memory usage.','HUD',false],
+['biome_hud','Biome HUD','Current biome.','HUD',false],
+['potion_hud','Potion HUD','Active status effects.','HUD',false],
+['target_hud','Target HUD','Entity under crosshair information.','HUD',false],
+['totem_counter','Totem Pop Counter','Session totem-pop count.','COUNTER',false],
+['toggle_sprint','Toggle Sprint','Sprint quality-of-life toggle.','UTILITY',false],
+['toggle_sneak','Toggle Sneak','Sneak quality-of-life toggle.','UTILITY',false],
+['zoom','Zoom','Camera zoom module slot.','UTILITY',false],
+['mouse_tweaks','Mouse Tweaks','Inventory QoL compatibility slot.','UTILITY',false],
+['critical_colors','Critical Hit Color','Custom visual accent color.','VISUAL',false],
+['custom_crosshair','Custom Crosshair','Simple custom center crosshair.','VISUAL',false]
+];
+const themes=[['Purple King','#9b65ff','#7040cc','#0b0714'],['Midnight Black','#8b7cff','#433b75','#040409'],['Crimson King','#ff4568','#9f1738','#10050b'],['Violet Core','#b36bff','#7136c8','#0c0615'],['Ocean Blue','#38bdf8','#075985','#041019'],['Emerald','#10b981','#047857','#04120d'],['Rose Gold','#e9a6a6','#9f626d','#11090d'],['Monochrome','#e5e7eb','#737780','#07080a']];
+let selectedTheme='Purple King';
+function renderModules(){const q=document.querySelector('#search').value.toLowerCase(),cat=document.querySelector('#filter').value;const list=modules.filter(m=>(cat==='all'||m[3]===cat)&&(`${m[1]} ${m[2]}`.toLowerCase().includes(q)));document.querySelector('#moduleCards').innerHTML=list.map(m=>`<div class="module"><div><strong>${m[1]}</strong><small>${m[2]}</small></div><button class="switch ${m[4]?'on':''}" aria-label="Toggle ${m[1]}" data-id="${m[0]}"></button></div>`).join('');document.querySelector('#enabledCount').textContent=modules.filter(m=>m[4]).length;document.querySelectorAll('.switch').forEach(b=>b.onclick=()=>{let m=modules.find(x=>x[0]===b.dataset.id);m[4]=!m[4];renderModules()})}
+function renderThemes(){document.querySelector('#themeCards').innerHTML=themes.map(t=>`<button class="theme ${t[0]===selectedTheme?'selected':''}" data-name="${t[0]}"><div class="swatches"><i style="background:${t[1]}"></i><i style="background:${t[2]}"></i><i style="background:${t[3]}"></i></div><b>${t[0]}</b></button>`).join('');document.querySelectorAll('.theme').forEach(b=>b.onclick=()=>{selectedTheme=b.dataset.name;const t=themes.find(x=>x[0]===selectedTheme);document.documentElement.style.setProperty('--a',t[1]);document.documentElement.style.setProperty('--a2',t[2]);document.documentElement.style.setProperty('--bg',t[3]);renderThemes()})}
+document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>{document.querySelectorAll('.nav').forEach(x=>x.classList.toggle('active',x===b));['modules','themes','hud','about'].forEach(id=>document.getElementById(id).classList.toggle('hidden',id!==b.dataset.page))});
+document.querySelector('#search').addEventListener('input',renderModules);document.querySelector('#filter').addEventListener('change',renderModules);
+document.querySelector('#allOn').onclick=()=>{modules.forEach(m=>m[4]=true);renderModules()};document.querySelector('#allOff').onclick=()=>{modules.forEach(m=>m[4]=false);renderModules()};
+renderModules();renderThemes();
+</script></body></html>

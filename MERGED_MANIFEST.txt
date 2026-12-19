@@ -1,0 +1,9 @@
+FLEXXZI CLIENT — ULTRA PLUS (Combined Source Package)
+Target: Minecraft Java Edition 1.21.11 (Fabric Client-Side Only)
+Default Theme: Purple King
+Default GUI Key: RIGHT SHIFT
+HUD Editor Key: RIGHT CONTROL
+
+Included directories:
+- versions/1.21.11/ : Full Gradle + Fabric Loom 1.21.11 client-side source code
+- versions/26.2/   : Separate reserved compatibility profile (do not mix 1.21.11 JAR with 26.2)

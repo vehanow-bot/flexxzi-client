@@ -1,0 +1,34 @@
+FLEXXZI CLIENT — GOD KING EDITION
+Engineering status (2026-12-18)
+
+Retained the uploaded Fabric Java source project for Minecraft 1.21.11.
+Added an English keybind translation file and a Windows build helper
+(BUILD_WINDOWS.bat) that checks Java/Gradle availability and runs a clean
+Gradle build. Updated Khmer documentation with build and installation steps
+and explicit feature limitations.
+
+PROJECT CONTENT:
+- Fabric client initializer and module manager
+- Module screen with category filtering/search/toggles/theme/config controls
+- HUD renderer and HUD editor
+- Config persistence, keybinds, themes and performance helpers
+- HUD/module source files for FPS, ping, coordinates, CPS, armor, keystrokes,
+  direction, world clock, speed, memory, biome, potion effects, target HUD,
+  and custom crosshair
+
+NOT VERIFIED:
+- No Gradle executable or Gradle wrapper is present in this package.
+- Java 21 exists in the preparation environment, but Gradle/Fabric dependencies
+  could not be fetched due to unavailable outbound network access.
+- No successful Gradle compilation, remap, Minecraft launch, GUI runtime test,
+  or in-game HUD test has been performed.
+- No compiled JAR is included.
+- Zoom and Toggle Sneak classes are placeholders and are not registered.
+  Mouse Tweaks is a placeholder. Totem Pop Counter has no automatic event
+  detection. Other advanced PvP features require implementation and testing.
+- HTML preview is a standalone prototype; it does not control the Java mod.
+
+This is an upgraded build-preparation source package, NOT a verified release.
+Build it on a connected Windows/Linux/macOS development machine with JDK 21,
+a Gradle version compatible with Fabric Loom 1.14, and access to Fabric/Maven
+repositories. Fix any compiler errors before distributing the JAR.
